@@ -9,7 +9,7 @@ echo "📦 Instalando dependencias..."
 python3 -m pip install -r requirements.txt
 
 echo "🚀 Inicializando Reflex..."
-reflex init
+reflex init --no-agents
 
 echo "🏗️ Building frontend..."
 reflex export --frontend-only
