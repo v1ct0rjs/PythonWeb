@@ -1,8 +1,8 @@
 httptools==0.6.1; python_version < "3.14"
 uvloop==0.19.0; python_version < "3.14"
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 PyYAML
-reflex==0.9.8.post1
+reflex==0.12.1.post1
 websockets
 requests
 supabase
