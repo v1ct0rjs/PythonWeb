@@ -13,6 +13,7 @@ config = rx.Config(
         "http://localhost:3000",
     ],
     frontend_port=3000,
+    show_built_with_reflex=False,            # Ocultar el distintivo "Built with Reflex"
     frontend_packages=[                      # <── ❷ lock rc-util forever
         "rc-util@5.40.1",
     ],
